@@ -1,0 +1,4 @@
+storePassword=REEMPLAZA_CON_LA_CONTRASENA_DEL_KEYSTORE
+keyPassword=REEMPLAZA_CON_LA_CONTRASENA_DE_LA_CLAVE
+keyAlias=REEMPLAZA_CON_EL_ALIAS
+storeFile=../../upload-keystore.jks
